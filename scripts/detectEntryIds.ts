@@ -78,7 +78,7 @@ async function main() {
   }
 
   console.log("\n🔍 Detected fields:");
-  fields.forEach((f) => console.log(`  ${f.entryId}  ← "${f.label}"`))
+  fields.forEach((f) => console.log(`  ${f.entryId}  ← "${f.label}"`));
 
   // Auto-match Name / Email / Mobile
   const lc = (s: string) => s.toLowerCase();
