@@ -3,4 +3,5 @@ dist/
 .env
 *.log
 output/
-scripts/data/
+scripts/data/participants.json
+scripts/data/formConfig.json
